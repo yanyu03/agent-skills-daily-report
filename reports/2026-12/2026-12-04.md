@@ -6,14 +6,14 @@
 ## 今日概览
 
 - **收录仓库：** 10 个
-- **发现 SKILL.md：** 1230 个
+- **发现 SKILL.md：** 1231 个
 - **本期读取 Skill：** 20 个
 - **含 Skill 仓库：** 7 个
 - **重点推荐：** 3 个
-- **合计 Stars：** 2,511,633
+- **合计 Stars：** 2,513,249
 - **主要语言：** TypeScript（3）、JavaScript（3）、Shell（2）、Python（2）
 - **仓库用途分布：** 命令行智能助手（3）、资源导航与项目索引（2）、其他 Agent Skills 与方法论（2）、开发库、平台与基础设施（1）、多智能体框架与任务编排（1）、低代码自动化与工作流（1）
-- **生成时间：** 2026-12-04 05:31（Asia/Shanghai）
+- **生成时间：** 2026-12-04 19:01（Asia/Shanghai）
 
 
 ## 今日推荐 Skill
@@ -60,8 +60,8 @@
 
 | 使用场景 | 本期 Skill | 适合解决的问题 |
 | --- | --- | --- |
-| 编程与代码审查 | [diagnosing-superpowers](https://github.com/obra/superpowers/blob/main/skills/diagnosing-superpowers/SKILL.md)、[agent-eval](https://github.com/affaan-m/ECC/blob/main/skills/agent-eval/SKILL.md)、[codebase-design](https://github.com/mattpocock/skills/blob/main/skills/engineering/codebase-design/SKILL.md)、[n8n:community-pr-readiness-check](https://github.com/n8n-io/n8n/blob/master/.agents/skills/community-pr-readiness-check/SKILL.md)、[rea-changelog-update](https://github.com/morluto/rea/blob/main/.agents/skills/rea-changelog-update/SKILL.md) 等 7 个 | 调试、测试、重构、代码审查和版本控制工作流。 |
-| 内容与设计 | [brainstorming](https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md)、[accessibility](https://github.com/affaan-m/ECC/blob/main/skills/accessibility/SKILL.md)、[algorithmic-art](https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/SKILL.md)、[rea-analysis-optimization](https://github.com/morluto/rea/blob/main/.agents/skills/rea-analysis-optimization/SKILL.md)、[n8n:agent-design-language](https://github.com/n8n-io/n8n/blob/master/.agents/skills/agent-design-language/SKILL.md) | 图文、品牌、视觉、演示和内容生产。 |
+| 内容与设计 | [brainstorming](https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md)、[accessibility](https://github.com/affaan-m/ECC/blob/main/skills/accessibility/SKILL.md)、[rea-artifact-format](https://github.com/morluto/rea/blob/main/.agents/skills/rea-artifact-format/SKILL.md)、[algorithmic-art](https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/SKILL.md)、[rea-analysis-optimization](https://github.com/morluto/rea/blob/main/.agents/skills/rea-analysis-optimization/SKILL.md) 等 6 个 | 图文、品牌、视觉、演示和内容生产。 |
+| 编程与代码审查 | [diagnosing-superpowers](https://github.com/obra/superpowers/blob/main/skills/diagnosing-superpowers/SKILL.md)、[agent-eval](https://github.com/affaan-m/ECC/blob/main/skills/agent-eval/SKILL.md)、[codebase-design](https://github.com/mattpocock/skills/blob/main/skills/engineering/codebase-design/SKILL.md)、[n8n:community-pr-readiness-check](https://github.com/n8n-io/n8n/blob/master/.agents/skills/community-pr-readiness-check/SKILL.md)、[ask-matt](https://github.com/mattpocock/skills/blob/main/skills/engineering/ask-matt/SKILL.md) 等 6 个 | 调试、测试、重构、代码审查和版本控制工作流。 |
 | 其他场景 | [dispatching-parallel-agents](https://github.com/obra/superpowers/blob/main/skills/dispatching-parallel-agents/SKILL.md)、[rea-bug-fix](https://github.com/morluto/rea/blob/main/.agents/skills/rea-bug-fix/SKILL.md)、[ponytail-debt](https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-debt/SKILL.md)、[n8n:backend-docs-refresh](https://github.com/n8n-io/n8n/blob/master/.agents/skills/backend-docs-refresh/SKILL.md) | 公开元数据不足，需要阅读 Skill 正文后进一步判断。 |
 | 文档与办公 | [academy-guide](https://github.com/anthropics/skills/blob/main/skills/academy-guide/SKILL.md)、[code-review](https://github.com/mattpocock/skills/blob/main/skills/engineering/code-review/SKILL.md) | PDF、Word、表格、幻灯片和办公文件处理。 |
 | 数据与研究 | [ponytail-gain](https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-gain/SKILL.md) | 数据分析、检索、评测、知识库和研究任务。 |
@@ -71,7 +71,7 @@
 
 | 仓库 | 发现 SKILL.md | 本期读取 | 代表 Skill | 活跃度 | 许可证 |
 | --- | ---: | ---: | --- | --- | --- |
-| [morluto/rea](https://github.com/morluto/rea) | 7 | 3 | [rea-analysis-optimization](https://github.com/morluto/rea/blob/main/.agents/skills/rea-analysis-optimization/SKILL.md)、[rea-bug-fix](https://github.com/morluto/rea/blob/main/.agents/skills/rea-bug-fix/SKILL.md)、[rea-changelog-update](https://github.com/morluto/rea/blob/main/.agents/skills/rea-changelog-update/SKILL.md) | 活跃 | MIT |
+| [morluto/rea](https://github.com/morluto/rea) | 8 | 3 | [rea-analysis-optimization](https://github.com/morluto/rea/blob/main/.agents/skills/rea-analysis-optimization/SKILL.md)、[rea-artifact-format](https://github.com/morluto/rea/blob/main/.agents/skills/rea-artifact-format/SKILL.md)、[rea-bug-fix](https://github.com/morluto/rea/blob/main/.agents/skills/rea-bug-fix/SKILL.md) | 活跃 | MIT |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | 40 | 3 | [ask-matt](https://github.com/mattpocock/skills/blob/main/skills/engineering/ask-matt/SKILL.md)、[code-review](https://github.com/mattpocock/skills/blob/main/skills/engineering/code-review/SKILL.md)、[codebase-design](https://github.com/mattpocock/skills/blob/main/skills/engineering/codebase-design/SKILL.md) | 活跃 | MIT |
 | [obra/superpowers](https://github.com/obra/superpowers) | 15 | 3 | [brainstorming](https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md)、[diagnosing-superpowers](https://github.com/obra/superpowers/blob/main/skills/diagnosing-superpowers/SKILL.md)、[dispatching-parallel-agents](https://github.com/obra/superpowers/blob/main/skills/dispatching-parallel-agents/SKILL.md) | 活跃 | MIT |
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 1089 | 3 | [accessibility](https://github.com/affaan-m/ECC/blob/main/skills/accessibility/SKILL.md)、[agent-architecture-audit](https://github.com/affaan-m/ECC/blob/main/skills/agent-architecture-audit/SKILL.md)、[agent-eval](https://github.com/affaan-m/ECC/blob/main/skills/agent-eval/SKILL.md) | 活跃 | MIT |
@@ -86,10 +86,10 @@
 
 - **仓库定位：** 在终端或编辑器中调用模型完成代码解释、生成、修改、检索和自动化任务。
 - **仓库状态：** 活跃；许可证 MIT
-- **扫描说明：** 发现 7 个 SKILL.md，本期读取前 3 个。
+- **扫描说明：** 发现 8 个 SKILL.md，本期读取前 3 个。
 
 <details>
-<summary>展开查看 3 个 Skill；仓库共发现 7 个 SKILL.md</summary>
+<summary>展开查看 3 个 Skill；仓库共发现 8 个 SKILL.md</summary>
 
 #### [rea-analysis-optimization](https://github.com/morluto/rea/blob/main/.agents/skills/rea-analysis-optimization/SKILL.md)
 
@@ -99,6 +99,14 @@
 - **风险：** 中（会执行命令或脚本）
 - **来源路径：** `.agents/skills/rea-analysis-optimization/SKILL.md`
 
+#### [rea-artifact-format](https://github.com/morluto/rea/blob/main/.agents/skills/rea-artifact-format/SKILL.md)
+
+- **说明：** Add or change a file format that inspect_artifact recognizes and extract_artifact extracts, such as a firmware image, ROM or compiled program container; not for provider-backed native analysis.
+- **场景：** 内容与设计
+- **结构：** 61/100（基础可读）；scripts 0、references 0、assets 0
+- **风险：** 低（未发现脚本、预授权工具或明显写入操作）
+- **来源路径：** `.agents/skills/rea-artifact-format/SKILL.md`
+
 #### [rea-bug-fix](https://github.com/morluto/rea/blob/main/.agents/skills/rea-bug-fix/SKILL.md)
 
 - **说明：** Fix a reproduced REA defect at its owning boundary; use when a tool, contract, recovery, lifecycle, or result is wrong, not for new features or suite-wide CI audits.
@@ -106,14 +114,6 @@
 - **结构：** 61/100（基础可读）；scripts 0、references 0、assets 0
 - **风险：** 低（未发现脚本、预授权工具或明显写入操作）
 - **来源路径：** `.agents/skills/rea-bug-fix/SKILL.md`
-
-#### [rea-changelog-update](https://github.com/morluto/rea/blob/main/.agents/skills/rea-changelog-update/SKILL.md)
-
-- **说明：** Prepare or rewrite REA release changelogs and GitHub release notes from pinned Git history, with verified contributor thanks and Release Please synchronization.
-- **场景：** 编程与代码审查
-- **结构：** 51/100（基础可读）；scripts 0、references 0、assets 0
-- **风险：** 高（涉及凭据或密钥）
-- **来源路径：** `.agents/skills/rea-changelog-update/SKILL.md`
 
 </details>
 
@@ -326,16 +326,16 @@
 
 | 排名 | 项目 | 仓库定位 | Stars | 语言 | 活跃度 | 许可证 |
 | ---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [morluto/rea](https://github.com/morluto/rea) | 命令行智能助手 | 488,435 | TypeScript | 活跃 | MIT |
-| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | 资源导航与项目索引 | 338,549 | Shell | 活跃 | MIT |
-| 3 | [obra/superpowers](https://github.com/obra/superpowers) | 开发库、平台与基础设施 | 332,201 | Shell | 活跃 | MIT |
-| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 多智能体框架与任务编排 | 315,856 | JavaScript | 活跃 | MIT |
-| 5 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 低代码自动化与工作流 | 213,033 | TypeScript | 活跃 | 需人工核验 |
-| 6 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 其他 Agent Skills 与方法论 | 204,255 | JavaScript | 活跃 | MIT |
-| 7 | [anthropics/skills](https://github.com/anthropics/skills) | 其他 Agent Skills 与方法论 | 204,009 | Python | 活跃 | 需人工核验 |
-| 8 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 资源导航与项目索引 | 146,763 | Python | 活跃 | Apache-2.0 |
-| 9 | [garrytan/gstack](https://github.com/garrytan/gstack) | 命令行智能助手 | 143,375 | TypeScript | 活跃 | MIT |
-| 10 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 命令行智能助手 | 125,157 | JavaScript | 活跃 | MIT |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | 命令行智能助手 | 489,024 | TypeScript | 活跃 | MIT |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | 资源导航与项目索引 | 338,898 | Shell | 活跃 | MIT |
+| 3 | [obra/superpowers](https://github.com/obra/superpowers) | 开发库、平台与基础设施 | 332,563 | Shell | 活跃 | MIT |
+| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 多智能体框架与任务编排 | 316,215 | JavaScript | 活跃 | MIT |
+| 5 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 低代码自动化与工作流 | 213,080 | TypeScript | 活跃 | 需人工核验 |
+| 6 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 其他 Agent Skills 与方法论 | 204,546 | JavaScript | 活跃 | MIT |
+| 7 | [anthropics/skills](https://github.com/anthropics/skills) | 其他 Agent Skills 与方法论 | 204,217 | Python | 活跃 | 需人工核验 |
+| 8 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 资源导航与项目索引 | 146,835 | Python | 活跃 | Apache-2.0 |
+| 9 | [garrytan/gstack](https://github.com/garrytan/gstack) | 命令行智能助手 | 142,467 | TypeScript | 活跃 | MIT |
+| 10 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 命令行智能助手 | 125,404 | JavaScript | 活跃 | MIT |
 
 ## 仓库层选型提醒
 
