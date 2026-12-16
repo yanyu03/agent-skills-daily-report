@@ -10,10 +10,10 @@
 - **本期读取 Skill：** 20 个
 - **含 Skill 仓库：** 7 个
 - **重点推荐：** 3 个
-- **合计 Stars：** 2,567,806
+- **合计 Stars：** 2,571,951
 - **主要语言：** TypeScript（3）、JavaScript（3）、Shell（2）、Python（2）
 - **仓库用途分布：** 命令行智能助手（3）、资源导航与项目索引（2）、其他 Agent Skills 与方法论（2）、开发库、平台与基础设施（1）、多智能体框架与任务编排（1）、低代码自动化与工作流（1）
-- **生成时间：** 2026-12-16 00:00（Asia/Shanghai）
+- **生成时间：** 2026-12-16 17:49（Asia/Shanghai）
 
 
 ## 今日推荐 Skill
@@ -326,16 +326,16 @@
 
 | 排名 | 项目 | 仓库定位 | Stars | 语言 | 活跃度 | 许可证 |
 | ---: | --- | --- | ---: | --- | --- | --- |
-| 1 | [morluto/rea](https://github.com/morluto/rea) | 命令行智能助手 | 500,246 | TypeScript | 活跃 | MIT |
-| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | 资源导航与项目索引 | 347,934 | Shell | 活跃 | MIT |
-| 3 | [obra/superpowers](https://github.com/obra/superpowers) | 开发库、平台与基础设施 | 338,279 | Shell | 活跃 | MIT |
-| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 多智能体框架与任务编排 | 323,267 | JavaScript | 活跃 | MIT |
-| 5 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 低代码自动化与工作流 | 214,230 | TypeScript | 活跃 | 需人工核验 |
-| 6 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 其他 Agent Skills 与方法论 | 213,678 | JavaScript | 活跃 | MIT |
-| 7 | [anthropics/skills](https://github.com/anthropics/skills) | 其他 Agent Skills 与方法论 | 208,320 | Python | 活跃 | 需人工核验 |
-| 8 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 资源导航与项目索引 | 148,165 | Python | 活跃 | Apache-2.0 |
-| 9 | [garrytan/gstack](https://github.com/garrytan/gstack) | 命令行智能助手 | 144,139 | TypeScript | 活跃 | MIT |
-| 10 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 命令行智能助手 | 129,548 | JavaScript | 活跃 | MIT |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | 命令行智能助手 | 501,104 | TypeScript | 活跃 | MIT |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | 资源导航与项目索引 | 348,857 | Shell | 活跃 | MIT |
+| 3 | [obra/superpowers](https://github.com/obra/superpowers) | 开发库、平台与基础设施 | 338,856 | Shell | 活跃 | MIT |
+| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 多智能体框架与任务编排 | 323,690 | JavaScript | 活跃 | MIT |
+| 5 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 低代码自动化与工作流 | 214,300 | TypeScript | 活跃 | 需人工核验 |
+| 6 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 其他 Agent Skills 与方法论 | 214,272 | JavaScript | 活跃 | MIT |
+| 7 | [anthropics/skills](https://github.com/anthropics/skills) | 其他 Agent Skills 与方法论 | 208,565 | Python | 活跃 | 需人工核验 |
+| 8 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 资源导航与项目索引 | 148,231 | Python | 活跃 | Apache-2.0 |
+| 9 | [garrytan/gstack](https://github.com/garrytan/gstack) | 命令行智能助手 | 144,279 | TypeScript | 活跃 | MIT |
+| 10 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 命令行智能助手 | 129,797 | JavaScript | 活跃 | MIT |
 
 ## 仓库层选型提醒
 
